@@ -1,0 +1,37 @@
+/*
+ * Full Name:    Isabella Ferrisi
+ * Student ID:   002077163
+ * Course:       EECE 2140 - Computing Fundamentals for Engineers
+ * Section:      05
+ * Semester:     Fall 2026
+ * Assignment:   Course Project - Connect 4
+ * File:         GradeItem.h
+ * Compilation:  g++ -std=c++11 -Wall src/GradeItem.cpp -o project
+ * Description:  This program will allow two users to play a game of Connect 4.
+*/
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+#ifndef GRADEITEM_H // if gradeitem.h is not defined
+#define GRADEITEM_H // define gradeitem.h
+
+
+class GradeItem { // GradeItem class definition
+protected:
+    string Name; // Name of the grade item
+    double Score; // Earned score of the grade item
+    double MaxScore; // Max score of the grade item
+
+public:
+    GradeItem (string name, double Score, double MaxScore); // constructor of GradeItem class
+    virtual ~GradeItem(); // virtual destructor of GradeItem class
+    string getName() const; // get name
+    double getScore() const; // get score
+    double getMaxScore() const; // get max score
+    virtual double percent() const = 0; // virtual function to calculate percentage
+    virtual GradeItem* clone() const = 0; // virtual function to clone the object
+    friend ostream& operator<<(ostream& os, const GradeItem& item); // friend function to overload << operator
+};
+#endif // end if defined
