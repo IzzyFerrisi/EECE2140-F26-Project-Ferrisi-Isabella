@@ -21,8 +21,10 @@ using namespace std;
 class Exam : public GradeItem // Exam class definition derived from base class GradeItem
 {
 public:
-    Exam(string name, double Score, double MaxScore); // constructor of Exam class
+    Exam(string name, double Score, double MaxScore, bool bonus); // constructor of Exam class
     double percent() const override; // override percent function to calculate percentage
     GradeItem* clone() const override; // override clone function to clone the object
+private:
+    bool hasBonus; // true if student got bonus question correct
 };
 #endif // end if defined
