@@ -4,19 +4,19 @@
  * Course:       EECE 2140 - Computing Fundamentals for Engineers
  * Section:      05
  * Semester:     Fall 2026
- * Assignment:   Course Project - Connect 4
+ * Assignment:   Course Project - Gradebook Calculator
  * File:         GradeItem.h
  * Compilation:  g++ -std=c++11 -Wall src/GradeItem.cpp -o project
- * Description:  This program will allow two users to play a game of Connect 4.
+ * Description:  Class definition for base class GradeItem (grade with a name, score, max score, and percent)
+ *               base class to be inherited by derived classes Homework, Exam, Lab, and InClass
 */
-
-#include <iostream>
-#include <string>
-using namespace std;
 
 #ifndef GRADEITEM_H // if gradeitem.h is not defined
 #define GRADEITEM_H // define gradeitem.h
 
+#include <iostream>
+#include <string>
+using namespace std;
 
 class GradeItem { // GradeItem class definition
 protected:

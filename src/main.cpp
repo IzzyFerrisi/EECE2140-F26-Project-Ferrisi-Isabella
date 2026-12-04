@@ -4,10 +4,10 @@
  * Course:       EECE 2140 - Computing Fundamentals for Engineers
  * Section:      05
  * Semester:     Fall 2026
- * Assignment:   Course Project - Connect 4
+ * Assignment:   Course Project - Gradebook Calculator
  * File:         main.cpp
  * Compilation:  g++ -std=c++11 -Wall src/main.cpp -o project
- * Description:  This program will allow two users to play a game of Connect 4.
+ * Description:  This is the main function for the Gradebook Calculator program.
 */
 
 // TODO: Include your own class headers here.
