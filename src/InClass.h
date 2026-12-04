@@ -9,3 +9,20 @@
  * Compilation:  g++ -std=c++11 -Wall src/InClass.cpp -o project
  * Description:  Class definition for class InClass derived from base class GradeItem
 */
+
+#ifndef INCLASS_H // if inclass.h is not defined
+#define INCLASS_H // define inclass.h
+
+#include <iostream>
+#include <string>
+using namespace std;
+#include "GradeItem.h"
+
+class InClass : public GradeItem // InClass class definition derived from base class GradeItem
+{
+public:
+    InClass(string name, double Score, double MaxScore); // constructor of InClass class
+    double percent() const override; // override percent function to calculate percentage
+    GradeItem* clone() const override; // override clone function to clone the object
+};
+#endif // end if defined

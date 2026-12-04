@@ -18,7 +18,8 @@
 #include <string>
 using namespace std;
 
-class GradeItem { // GradeItem class definition
+class GradeItem // GradeItem class definition
+{ 
 protected:
     string Name; // Name of the grade item
     double Score; // Earned score of the grade item

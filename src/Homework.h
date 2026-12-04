@@ -18,7 +18,8 @@
 using namespace std;
 #include "GradeItem.h"
 
-class Homework : public GradeItem {
+class Homework : public GradeItem // Homework class definition derived from base class GradeItem
+{
 public:
     Homework(string name, double Score, double MaxScore, bool isLate); // constructor of Homework class
     double percent() const override; // override percent function to calculate percentage
