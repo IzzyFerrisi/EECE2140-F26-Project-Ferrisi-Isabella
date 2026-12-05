@@ -111,7 +111,7 @@ int main()
         }
         else if (choice == 2) {
             for (int i = 0; i < book.getCount(); i++) {
-                cout << book[i] << endl;
+                cout << fixed << setprecision(2) << book[i] << endl;
             }
         }
         else if (choice == 3) {
