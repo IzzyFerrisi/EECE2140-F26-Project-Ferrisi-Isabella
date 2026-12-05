@@ -6,18 +6,13 @@
  * Semester:     Fall 2026
  * Assignment:   Course Project - Gradebook Calculator
  * File:         main.cpp
- * Compilation:  g++ -std=c++11 -Wall src/main.cpp -o project
+ * Compilation:  g++ -std=c++11 -Wall src/ *.cpp -o project
  * Description:  This is the main function for the Gradebook Calculator program.
 */
 
-// TODO: Include your own class headers here.
-
-// Keep main() short: create the top-level object(s) and hand the work
-// to your classes and functions (Handout requirement R7).
-
-
-
 #include <iostream>
+#include <string>
+using namespace std;
 #include "GradeItem.h"
 #include "Homework.h"
 #include "Exam.h"
@@ -25,10 +20,125 @@
 #include "InClass.h"
 #include "GradeBook.h"
 
+const string ReportFile = "report.txt";
 
+int getChoice() {
+    int choice;
+    if (!(cin >> choice)) {
+        if (cin.eof()) {
+            return 6; 
+        }
+        cin.clear();
+        cin.ignore(1000, '\n');
+        return -1;
+    }
+    return choice;
+}
+
+void addNewItem(GradeBook& book, string filename) {
+    char type;
+    string name;
+    double score;
+    double maxscore;
+    int other = 0;
+
+    cout << "Type (Homework (H), Lab (L), In-Class activity (I), Exam (E)): ";
+    cin >> type;
+    cout << "Name: ";
+    cin >> name;
+    cout << "Score: ";
+    cin >> score;
+    cout << "Maximum Score: ";
+    cin >> maxscore;
+    if (type == 'E') {
+        cout << "Did student correctly answer the bonus question? (1 for yes, 0 for no): ";
+        cin >> other;
+    }
+    if (type == 'H') {
+        cout << "Was Homework handed in late? (1 for yes, 0 for no): ";
+        cin >> other;
+    }
+    if (type == 'I') {
+        cout << "Did the student attend the class in which the in-class activity took place? (1 for yes, 0 for no): ";
+        cin >> other;
+    }
+
+    if (!cin) {
+        cin.clear();
+        cin.ignore(1000, '\n');
+        cout << "Invalid item input." << endl;
+        return;
+    }
+
+    if (!book.addItem(type, name, score, maxscore, other)) {
+        cout << "Failed to add item." << endl;
+        return;
+    }
+    cout << "Item added successfully." << endl;
+
+    if (filename != "") {
+        book.appendToFile(filename, type, name, score, maxscore, other);
+    }
+}
 
 int main()
 {
-std::cout << "project coming soon..." << std::endl;
+    GradeBook book;
+    string filename = "";
+    int choice = 0;
+    
+    while (choice != 6) {
+        cout << endl;
+        cout << "---------------- Gradebook Calculator Menu ----------------" << endl;
+        cout << "1) Load grade file" << endl;
+        cout << "2) List grade items" << endl;
+        cout << "3) Show course grade" << endl;
+        cout << "4) Add a grade item to grade file" << endl;
+        cout << "5) Write student report card" << endl;
+        cout << "6) Quit" << endl;
+        cout << "Enter choice number: ";
+        choice = getChoice();
+
+        if (choice == 1) {
+            string name;
+            cout << "File name: ";
+            cin >> name; 
+            if (book.loadFile(name)) {
+                filename = name;
+            }
+        }
+        else if (choice == 2) {
+            for (int i = 0; i < book.getCount(); i++) {
+                cout << book[i] << endl;
+            }
+        }
+        else if (choice == 3) {
+            if (book.getCount() == 0) {
+                cout << "No grades yet." << endl;
+            }
+            else {
+                cout << "Homework: " << book.GradeAverage('H') << "%" << endl;
+                cout << "Labs: " << book.GradeAverage('L') << "%" << endl;
+                cout << "In-Class Activities: " << book.GradeAverage('I') << "%" << endl;
+                cout << "Exams: " << book.GradeAverage('E') << "%" << endl;
+                cout << "Overall Grade: " << book.courseGrade() << "%" << endl;
+                cout << "Letter Grade: " << book.letter(book.letterGrade(book.courseGrade())) << endl;
+            }
+        }
+        else if (choice == 4) {
+            addNewItem(book, filename);
+        }
+        else if (choice == 5) {
+            if (book.writeReport(ReportFile)) {
+                cout << "Report Card available in " << ReportFile << "(Save and Rename for organization!!!)" << endl;
+            }
+        }
+        else if (choice == 6) {
+            cout << "Quitting..." << endl;
+        }
+        else {
+            cout << "Please enter a number between 1 and 6" << endl;
+        }
+    }
     return 0;
 }

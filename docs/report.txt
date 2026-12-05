@@ -1,0 +1,24 @@
+---------------- Report Card ----------------
+H HW1: 85/100 (85%)
+H HW2: 100/100 (100%)
+L LAB1: 49/50 (98%)
+L LAB2: 40/50 (80%)
+H HW3: 90/100 (80%)
+H HW4: 97/100 (87%)
+L LAB3: 47/50 (94%)
+H HW5: 96/100 (96%)
+L LAB4: 45/50 (90%)
+I INCLASS1: 10/15 (66.6667%)
+I INCLASS2: 4/5 (80%)
+E MIDTERM: 27/100 (32%)
+E FINAL: 94/100 (94%)
+H extraHWtestingappend: 12/70 (7.14286%)
+L extraLabtest: 10/10 (100%)
+
+Course Grade Averages:
+Homework: 75.8571%
+Labs: 92.4%
+In-class: 73.3333%
+Exams: 63%
+Overall Course Grade: 75.4248%
+Letter Grade: C

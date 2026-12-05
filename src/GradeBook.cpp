@@ -112,7 +112,7 @@ bool GradeBook::loadFile(string filename) {
             valid = (in >> other) ? true : false;
         }
         if (!valid || !addItem(type, name, score, maxscore, other)) {
-            cout << "Line " << linenumber << " : invalid input (skipped)" << endl;
+            cout << "Line " << linenumber << ": invalid input (skipped)" << endl;
         }
     }
     return true;
@@ -125,7 +125,7 @@ bool GradeBook::appendToFile(string filename, char type, string name, double sco
         return false;
     }
 
-    file << type << " " << name << " " << score << " " << maxscore;
+    file << '\n' << type << " " << name << " " << score << " " << maxscore;
     if (type != 'L') {
         file << " " << other;
     }
