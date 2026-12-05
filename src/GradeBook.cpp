@@ -12,21 +12,22 @@
 
 #include <fstream>
 #include <sstream>
+#include <iomanip>
 #include "GradeBook.h"
 #include "Homework.h"
 #include "Lab.h"
 #include "InClass.h"
 #include "Exam.h"
 
-const double Homework_weight = 0.20;
-const double Lab_weight = 0.30;
-const double InClass_weight = 0.10;
-const double Exam_weight = 0.40;
+const double Homework_weight = 0.30;
+const double Lab_weight = 0.20;
+const double InClass_weight = 0.15;
+const double Exam_weight = 0.35;
 
 const double A_cutoff = 90.0;
-const double B_cutoff = 80.0;
-const double C_cutoff = 70.0;
-const double D_cutoff = 60.0;
+const double B_cutoff = 75.0;
+const double C_cutoff = 60.0;
+const double D_cutoff = 50.0;
 
 GradeBook::GradeBook() {
 }
@@ -196,17 +197,17 @@ bool GradeBook::writeReport(string filename) const {
     }
 
     out << "---------------- Report Card ----------------" << endl;
+    out << "Course Grade Averages:" << endl;
+    out << "Homework: " << fixed << setprecision(2) << GradeAverage('H') << "%" << endl;
+    out << "Labs: " << fixed << setprecision(2) << GradeAverage('L') << "%" << endl;
+    out << "In-class: " << fixed << setprecision(2) << GradeAverage('I') << "%" << endl;
+    out << "Exams: " << fixed << setprecision(2) << GradeAverage('E') << "%" << endl;
+    out << "Overall Course Grade: " << fixed << setprecision(2) << courseGrade() << "%" << endl;
+    out << "Letter Grade: " << letter(letterGrade(courseGrade())) << endl;
+    out << endl;
     for (int i = 0; i < getCount(); i++) {
         out << types[i] << " " << *items[i] << endl;
     }
-    out << endl;
-    out << "Course Grade Averages:" << endl;
-    out << "Homework: " << GradeAverage('H') << "%" << endl;
-    out << "Labs: " << GradeAverage('L') << "%" << endl;
-    out << "In-class: " << GradeAverage('I') << "%" << endl;
-    out << "Exams: " << GradeAverage('E') << "%" << endl;
-    out << "Overall Course Grade: " << courseGrade() << "%" << endl;
-    out << "Letter Grade: " << letter(letterGrade(courseGrade())) << endl;
     return true;
 }
 

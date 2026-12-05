@@ -12,6 +12,7 @@
 
 #include <iostream>
 #include <string>
+#include <iomanip>
 using namespace std;
 #include "GradeItem.h"
 #include "Homework.h"
@@ -20,7 +21,8 @@ using namespace std;
 #include "InClass.h"
 #include "GradeBook.h"
 
-const string ReportFile = "report.txt";
+const string reportFolder = "docs/";
+const string reportTxt = "_report_card.txt";
 
 int getChoice() {
     int choice;
@@ -117,11 +119,11 @@ int main()
                 cout << "No grades yet." << endl;
             }
             else {
-                cout << "Homework: " << book.GradeAverage('H') << "%" << endl;
-                cout << "Labs: " << book.GradeAverage('L') << "%" << endl;
-                cout << "In-Class Activities: " << book.GradeAverage('I') << "%" << endl;
-                cout << "Exams: " << book.GradeAverage('E') << "%" << endl;
-                cout << "Overall Grade: " << book.courseGrade() << "%" << endl;
+                cout << "Homework: " << fixed << setprecision(2) << book.GradeAverage('H') << "%" << endl;
+                cout << "Labs: " << fixed << setprecision(2) << book.GradeAverage('L') << "%" << endl;
+                cout << "In-Class Activities: " << fixed << setprecision(2) << book.GradeAverage('I') << "%" << endl;
+                cout << "Exams: " << fixed << setprecision(2) << book.GradeAverage('E') << "%" << endl;
+                cout << "Overall Grade: " << fixed << setprecision(2) << book.courseGrade() << "%" << endl;
                 cout << "Letter Grade: " << book.letter(book.letterGrade(book.courseGrade())) << endl;
             }
         }
@@ -129,8 +131,12 @@ int main()
             addNewItem(book, filename);
         }
         else if (choice == 5) {
-            if (book.writeReport(ReportFile)) {
-                cout << "Report Card available in " << ReportFile << "(Save and Rename for organization!!!)" << endl;
+            string student;
+            cout << "Enter name of student: ";
+            cin >> student;
+            string ReportName = reportFolder + student + reportTxt;
+            if (book.writeReport(ReportName)) {
+                cout << "Report Card available in " << ReportName << endl;
             }
         }
         else if (choice == 6) {

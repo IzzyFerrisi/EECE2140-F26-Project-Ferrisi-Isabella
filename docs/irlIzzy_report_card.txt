@@ -1,0 +1,24 @@
+---------------- Report Card ----------------
+I Lab1: 9/10 (90%)
+I LAB2: 7/10 (70%)
+H HW1: 92/100 (92%)
+I LAB3: 0/10 (0%)
+H HW2: 97/100 (97%)
+I LAB4: 6/10 (60%)
+H HW3: 94/100 (94%)
+I LAB5: 9/10 (90%)
+E MIDTERM1: 51/100 (51%)
+I LAB6: 7/10 (70%)
+H HW4: 99/100 (99%)
+I LAB7: 7/10 (70%)
+H HW5: 97/100 (97%)
+I LAB8: 10/10 (100%)
+I LAB9: 10/10 (100%)
+
+Course Grade Averages:
+Homework: 95.8%
+Labs: 0%
+In-class: 72.2222%
+Exams: 51%
+Overall Course Grade: 57.4233%
+Letter Grade: D
