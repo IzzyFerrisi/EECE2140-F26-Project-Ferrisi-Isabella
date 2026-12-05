@@ -21,8 +21,10 @@ using namespace std;
 class InClass : public GradeItem // InClass class definition derived from base class GradeItem
 {
 public:
-    InClass(string name, double Score, double MaxScore); // constructor of InClass class
+    InClass(string name, double Score, double MaxScore, bool present); // constructor of InClass class
     double percent() const override; // override percent function to calculate percentage
     GradeItem* clone() const override; // override clone function to clone the object
+private:
+    bool wasPresent; // true is student attended class in whcih in class activity took place
 };
 #endif // end if defined
