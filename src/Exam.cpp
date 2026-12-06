@@ -24,6 +24,6 @@ double Exam::percent() const {
     return p;
 }
 
-GradeItem* Exam::clone() const {
-    return new Exam(*this);
+GradeItem* Exam::clone() const { // create a copy of the Exam object
+    return new Exam(*this); // return a pointer to the new Exam object
 }

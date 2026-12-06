@@ -10,26 +10,26 @@
 
 #include "GradeItem.h"
 
-GradeItem::GradeItem(string name, double score, double maxscore)
-    : Name(name), Score(score), MaxScore(maxscore) {
+GradeItem::GradeItem(string name, double score, double maxscore) // constructor
+    : Name(name), Score(score), MaxScore(maxscore) { // initialize the member variables
 }
 
-GradeItem::~GradeItem() {
+GradeItem::~GradeItem() { // destructor
 }
 
-string GradeItem::getName() const {
+string GradeItem::getName() const { // get the name of the grade item
     return Name;
 }
 
-double GradeItem::getScore() const {
+double GradeItem::getScore() const { // get the score of the grade item
     return Score;
 }
 
-double GradeItem::getMaxScore() const {
+double GradeItem::getMaxScore() const { // get the maximum score of the grade item
     return MaxScore;
 }
 
-ostream& operator<<(ostream& os, const GradeItem& item) {
-    os << item.Name << ": " << item.Score << "/" << item.MaxScore << " (" << item.percent() << "%)";
+ostream& operator<<(ostream& os, const GradeItem& item) { // overload the << operator for printing
+    os << item.Name << ": " << item.Score << "/" << item.MaxScore << " (" << item.percent() << "%)"; // print the grade item information
     return os;
 }

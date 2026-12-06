@@ -10,14 +10,14 @@
 
 #include "Lab.h"
 
-Lab::Lab(string name, double score, double maxscore)
-    : GradeItem(name, score, maxscore) {
+Lab::Lab(string name, double score, double maxscore) // constructor
+    : GradeItem(name, score, maxscore) { // initialize the member variables
 }
 
-double Lab::percent() const {
+double Lab::percent() const { // calculate the percentage for the lab assignment
     return Score / MaxScore * 100.0;
 }
 
-GradeItem* Lab::clone() const {
-    return new Lab(*this);
+GradeItem* Lab::clone() const { // create a copy of the Lab object
+    return new Lab(*this); // return a pointer to the new Lab object
 }

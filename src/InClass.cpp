@@ -10,17 +10,17 @@
 
 #include "InClass.h"
 
-InClass::InClass(string name, double score, double maxscore, bool present)
-    : GradeItem(name, score, maxscore), wasPresent(present) {
+InClass::InClass(string name, double score, double maxscore, bool present) // constructor
+    : GradeItem(name, score, maxscore), wasPresent(present) { // initialize the member variables
 }
 
-double InClass::percent() const {
-    if (!wasPresent) {
+double InClass::percent() const { // calculate the percentage for the in-class activity
+    if (!wasPresent) { // if the student was not present make the percentage 0
         return 0.0;
     }
     return Score / MaxScore * 100.0;
 }
 
-GradeItem* InClass::clone() const {
-    return new InClass(*this);
+GradeItem* InClass::clone() const { // create a copy of the InClass object
+    return new InClass(*this); // return a pointer to the new InClass object
 }
