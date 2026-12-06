@@ -1,13 +1,10 @@
 /*
- * Full Name:    Isabella Ferrisi
- * Student ID:   002077163
+ * Author:       Isabella Ferrisi
  * Course:       EECE 2140 - Computing Fundamentals for Engineers
- * Section:      05
  * Semester:     Fall 2026
- * Assignment:   Course Project - Gradebook Calculator
+ * Assignment:   Course Project - GradeBook Calculator
  * File:         Homework.h
- * Compilation:  g++ -std=c++11 -Wall src/Homework.cpp -o project
- * Description:  Class definition of class Homework derived from base class GradeItem
+ * Description:  Class definition of class Homework derived from base class GradeItem.
 */
 
 #ifndef HOMEWORK_H // if homework.h is not defined

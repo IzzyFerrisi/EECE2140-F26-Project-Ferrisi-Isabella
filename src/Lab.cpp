@@ -1,13 +1,11 @@
 /*
- * Full Name:    Isabella Ferrisi
- * Student ID:   002077163
+ * Author:       Isabella Ferrisi
  * Course:       EECE 2140 - Computing Fundamentals for Engineers
- * Section:      05
  * Semester:     Fall 2026
- * Assignment:   Course Project - Gradebook Calculator
+ * Assignment:   Course Project - GradeBook Calculator
  * File:         Lab.cpp
- * Compilation:  g++ -std=c++11 -Wall src/Lab.cpp -o project
- * Description:  Implementation for class Lab derived from base class GradeItem
+ * Description:  Implementation for class Lab derived from base class GradeItem. Calculates Lab grades by dividing the score 
+ *               by the max score.
 */
 
 #include "Lab.h"

@@ -1,13 +1,11 @@
 /*
- * Full Name:    Isabella Ferrisi
- * Student ID:   002077163
+ * Author:       Isabella Ferrisi
  * Course:       EECE 2140 - Computing Fundamentals for Engineers
- * Section:      05
  * Semester:     Fall 2026
- * Assignment:   Course Project - Gradebook Calculator
+ * Assignment:   Course Project - GradeBook Calculator
  * File:         GradeItem.cpp
- * Compilation:  g++ -std=c++11 -Wall src/GradeItem.cpp -o project
- * Description:  Implementation of gradeitem class
+ * Description:  Implementation of GradeItem class. Base class for all grade items. stores name, score, max score, and declares 
+ *               the virtual percent() and clone(). Defines operator<< for printing.
 */
 
 #include "GradeItem.h"

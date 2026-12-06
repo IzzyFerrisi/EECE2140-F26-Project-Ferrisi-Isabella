@@ -1,14 +1,11 @@
 /*
- * Full Name:    Isabella Ferrisi
- * Student ID:   002077163
+ * Author:       Isabella Ferrisi
  * Course:       EECE 2140 - Computing Fundamentals for Engineers
- * Section:      05
  * Semester:     Fall 2026
- * Assignment:   Course Project - Gradebook Calculator
+ * Assignment:   Course Project - GradeBook Calculator
  * File:         GradeItem.h
- * Compilation:  g++ -std=c++11 -Wall src/GradeItem.cpp -o project
  * Description:  Class definition for base class GradeItem (grade with a name, score, max score, and percent)
- *               base class to be inherited by derived classes Homework, Exam, Lab, and InClass
+ *               base class to be inherited by derived classes Homework, Exam, Lab, and InClass.
 */
 
 #ifndef GRADEITEM_H // if gradeitem.h is not defined

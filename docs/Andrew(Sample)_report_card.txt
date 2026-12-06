@@ -1,0 +1,13 @@
+---------------- Report Card ----------------
+Course Grade Averages:
+Homework: 80.00%
+Labs: 80.00%
+In-class: 100.00%
+Exams: 70.00%
+Overall Course Grade: 79.50%
+Letter Grade: B
+
+H HW1: 80.00/100.00 (80.00%)
+L LAB1: 40.00/50.00 (80.00%)
+I INCLASS1: 5.00/5.00 (100.00%)
+E EXAM1: 70.00/100.00 (70.00%)

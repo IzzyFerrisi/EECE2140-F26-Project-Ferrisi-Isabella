@@ -7,7 +7,9 @@
  * Assignment:   Course Project - Gradebook Calculator
  * File:         main.cpp
  * Compilation:  g++ -std=c++11 -Wall src/ *.cpp -o project
- * Description:  This is the main function for the Gradebook Calculator program.
+ * Description:  This is the main function for the Gradebook Calculator program. This program will give a menu that will give 
+ *               the user the option to load a grade file, list the grades in the file, show the overall grades in the course, 
+ *               add a grade to the file, and generate a report card file.
 */
 
 #include <iostream>

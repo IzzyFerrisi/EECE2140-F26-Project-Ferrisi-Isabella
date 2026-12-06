@@ -1,0 +1,9 @@
+---------------- Report Card ----------------
+Course Grade Averages:
+Homework: 0.00%
+Labs: 0.00%
+In-class: 0.00%
+Exams: 0.00%
+Overall Course Grade: 0.00%
+Letter Grade: F
+

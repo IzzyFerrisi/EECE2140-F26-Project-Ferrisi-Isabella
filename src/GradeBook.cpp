@@ -1,13 +1,12 @@
 /*
- * Full Name:    Isabella Ferrisi
- * Student ID:   002077163
+ * Author:       Isabella Ferrisi
  * Course:       EECE 2140 - Computing Fundamentals for Engineers
- * Section:      05
  * Semester:     Fall 2026
- * Assignment:   Course Project - Gradebook Calculator
+ * Assignment:   Course Project - GradeBook Calculator
  * File:         GradeBook.cpp
- * Compilation:  g++ -std=c++11 -Wall src/GradeBook.cpp -o project
- * Description:  Class definition for class GradeBook
+ * Description:  Implementation for class GradeBook. Takes all grade items and processes each ones specific rules. Loads the Grade 
+ *               files, creates and appends new items to file, computes averages for each item type, computes weight of each 
+ *               grade item, the letter grade, and writes the the report card. Defines operator[].  
 */
 
 #include <fstream>
